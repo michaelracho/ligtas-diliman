@@ -42,3 +42,5 @@ sets its canonical URL at load time.
 All accounts, reports and responders live in the browser's local storage, so nothing is shared between
 devices. Evacuation points and responder bases are approximate positions from OpenStreetMap, not an
 official UP evacuation plan.
+
+Live site: https://michaelracho.github.io/ligtas-diliman/
