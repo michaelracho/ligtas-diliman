@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Ligtas Diliman | UP Diliman Disaster Management Information System (DMIS)</title>
+    <meta name="description" content="Ligtas Diliman is a disaster management information system for UP Diliman: live weather and earthquake alerts, evacuation points with routes, emergency reporting and SOS, responder tracking, quick-dial hotlines and an offline first aid guide in English and Filipino." />
+    <meta name="keywords" content="Ligtas Diliman, UP Diliman, University of the Philippines Diliman, disaster management information system, DMIS, evacuation points, typhoon alert, earthquake, first aid, emergency hotlines, LIS 161" />
+    <meta name="author" content="Antonio Jose R. Gamboa" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#7B1113" />
+    <link rel="canonical" href="__SITE_URL__/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ligtas Diliman" />
+    <meta property="og:title" content="Ligtas Diliman | UP Diliman Disaster Management Information System" />
+    <meta property="og:description" content="Weather and earthquake alerts, evacuation routes, emergency reporting, responder tracking, quick dial and offline first aid for the UP Diliman community." />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:image" content="__SITE_URL__/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Ligtas Diliman",
+        "alternateName": "UP Diliman Disaster Management Information System",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "inLanguage": ["en", "fil"],
+        "description": "Disaster management information system for the University of the Philippines Diliman community: hazard alerts, evacuation points, emergency reporting, responder tracking, emergency hotlines and first aid.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PHP" },
+        "author": { "@type": "Person", "name": "Antonio Jose R. Gamboa" }
+      }
+    </script>
+      <script>
+      // Without a build-time SITE_URL, point canonical and social tags at wherever the site is served.
+      (function () {
+        if (document.querySelector('link[rel="canonical"]')) return;
+        var base = location.origin + location.pathname.replace(/index\.html$/, '');
+        var add = function (tag, attrs) {
+          var el = document.createElement(tag);
+          for (var k in attrs) el.setAttribute(k, attrs[k]);
+          document.head.appendChild(el);
+        };
+        add('link', { rel: 'canonical', href: base });
+        add('meta', { property: 'og:url', content: base });
+        add('meta', { property: 'og:image', content: base + 'og-image.png' });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <main style="font-family: system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.55; color: #1a1517">
+        <h1>Ligtas Diliman: UP Diliman Disaster Management Information System</h1>
+        <p>
+          Ligtas Diliman puts campus safety in one place for UP Diliman students, faculty and staff. It shows live weather and
+          earthquake alerts, the nearest evacuation point with a walking route, lets you report an emergency or send an SOS, tracks
+          responders on a map with an estimated arrival time, and keeps a quick-dial list of campus emergency hotlines and a first aid
+          guide that works offline. It is available in English and Filipino.
+        </p>
+        <p>In an emergency call 911 or the UP Diliman Police at (02) 8981-8500 local 113.</p>
+        <p>This is a student project for LIS 161 at the University of the Philippines Diliman and is not an official UP, PAGASA or PHIVOLCS service.</p>
+        <noscript>Please enable JavaScript to use the app.</noscript>
+      </main>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
